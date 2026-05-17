@@ -1,0 +1,1 @@
+SELECT wait_time FROM Customer
